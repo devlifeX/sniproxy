@@ -22,6 +22,8 @@ DNS server supporting UDP, TCP, DNS-over-TLS, DNS-over-QUIC, and DNS-over-HTTPS.
 
 ## Install
 
+For a full **Ubuntu/Debian** walkthrough, requirements, and troubleshooting, see [UBUNTU.md](UBUNTU.md) and the helper script [`ubuntu-setup.sh`](ubuntu-setup.sh).
+
 Grab a binary from the [releases page](https://github.com/mosajjal/sniproxy/releases), or:
 
 ```bash
